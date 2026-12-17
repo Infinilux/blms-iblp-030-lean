@@ -1,0 +1,112 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+
+=== Bridge030.lean ===
+'Bridge030.rooted_comparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge030.reachable_mask_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge030.strict_key_iff_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge030.depth_inverse' depends on axioms: [propext, Quot.sound]
+'Bridge030.column_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge030.point_list_inverse' depends on axioms: [propext, Quot.sound]
+'Bridge030.inferred_step_correct' depends on axioms: [propext, Quot.sound]
+'Bridge030.ComparisonKit.forward_path' does not depend on any axioms
+'Bridge030.ComparisonKit.lift_path' depends on axioms: [propext]
+'Bridge030.ComparisonKit.translate_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge030.ComparisonKit.inverse_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge030.ComparisonKit.translate_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge030.project_base030' does not depend on any axioms
+'Bridge030.BlockForm.suffix_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge030.BlockForm.asNumbered' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== NativeScan030.lean ===
+'NativeScan030.select_column' depends on axioms: [propext, Quot.sound]
+'NativeScan030.scan_project' depends on axioms: [propext, Quot.sound]
+'NativeScan030.ancestor_data_unique' depends on axioms: [propext, Quot.sound]
+'NativeScan030.retainPath_prefix' depends on axioms: [propext, Quot.sound]
+'NativeScan030.retainPath_new' depends on axioms: [propext, Quot.sound]
+'NativeScan030.projected_table_lt_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeScan030.source_key_projected_table_lt_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== NativePairs030.lean ===
+'NativePairs030.recoverSources_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePairs030.recoverImages_exact' depends on axioms: [propext, Quot.sound]
+'NativePairs030.reconstruct_paired_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePairs030.recover_whole_point_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePairs030.sourceRowKey_exact' depends on axioms: [propext, Quot.sound]
+
+=== Concrete030.lean ===
+'Concrete030.native_cut_first' depends on axioms: [propext, Quot.sound]
+'Concrete030.native_cut_regular' depends on axioms: [propext, Quot.sound]
+'Concrete030.project_completed_native' depends on axioms: [propext, Quot.sound]
+'Concrete030.project_nativeRow' depends on axioms: [propext, Quot.sound]
+'Concrete030.project_fullBlocks' depends on axioms: [propext, Quot.sound]
+'Concrete030.fullBlocks_count' depends on axioms: [propext, Quot.sound]
+'Concrete030.root_suffix_all' depends on axioms: [propext, Quot.sound]
+'Concrete030.root_index_three' does not depend on any axioms
+'Concrete030.project_raw_full_block' depends on axioms: [propext, Quot.sound]
+
+=== OrderTrace030.lean ===
+'OrderTrace030.selected_lex_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTrace030.rooted_selected_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderTrace030.original_row_number_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== OrdinaryTail030.lean ===
+'OrdinaryTail030.raw_copy_exact' depends on axioms: [propext, Quot.sound]
+'OrdinaryTail030.central_zero' does not depend on any axioms
+'OrdinaryTail030.cut_loop_exact' depends on axioms: [propext, Quot.sound]
+'OrdinaryTail030.repeated_live_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryTail030.real_branch_all_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryTail030.loop_controller_exact' depends on axioms: [propext, Quot.sound]
+'OrdinaryTail030.ordinary_output_below_controller' does not depend on any axioms
+'OrdinaryTail030.ordinary_branch_source_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== RawTransport030.lean ===
+'RawTransport030.project_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RawTransport030.project_block_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RawTransport030.move_points_increasing' depends on axioms: [propext, Quot.sound]
+'RawTransport030.move_marks_points' depends on axioms: [propext, Quot.sound]
+
+=== NativeAddress030.lean ===
+'NativeAddress030.image_lt' depends on axioms: [propext, Quot.sound]
+'NativeAddress030.image_functional' depends on axioms: [propext, Quot.sound]
+'NativeAddress030.moved_increasing' depends on axioms: [propext, Quot.sound]
+'NativeAddress030.nativeAddress_strict' depends on axioms: [propext, Quot.sound]
+
+=== OrdinaryCentral030.lean ===
+'OrdinaryCentral030.cut_regular' depends on axioms: [propext, Quot.sound]
+'OrdinaryCentral030.central_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryCentral030.central_first_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryCentral030.projected_central_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryCentral030.projected_central_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryCentral030.nativeWidth_exact' depends on axioms: [propext, Quot.sound]
+'OrdinaryCentral030.no_clipping' depends on axioms: [propext, Quot.sound]
+'OrdinaryCentral030.synced_width_of_livePath' depends on axioms: [propext, Quot.sound]
+
+=== NativeStar030.lean ===
+'NativeStar030.trace_exact' depends on axioms: [propext, Quot.sound]
+'NativeStar030.chase_concat_exact' depends on axioms: [propext, Quot.sound]
+'NativeStar030.inactive_old_bottom' depends on axioms: [propext, Quot.sound]
+
+=== SupportBridge030.lean ===
+'SupportBridge030.live_family_backwards' depends on axioms: [propext, Quot.sound]
+'SupportBridge030.scanner_picks_exact' depends on axioms: [propext, Quot.sound]
+'SupportBridge030.fixed_bottom_no_active_record' depends on axioms: [propext, Quot.sound]
+'SupportBridge030.width_from_attached_parent' depends on axioms: [propext, Quot.sound]
+'SupportBridge030.branch_width_and_live_cap' depends on axioms: [propext, Quot.sound]
+'SupportBridge030.native_interiors_exact' depends on axioms: [propext, Quot.sound]
+'SupportBridge030.first_family_member_in_native_interiors' depends on axioms: [propext, Quot.sound]
+
+=== NonRoot030.lean ===
+'NonRoot030.copy_source' depends on axioms: [propext, Quot.sound]
+'NonRoot030.copy_working' depends on axioms: [propext, Quot.sound]
+'NonRoot030.inert_copied_row' depends on axioms: [propext]
+'NonRoot030.nonroot_all_indices' depends on axioms: [propext, Quot.sound]
+
+=== OrdinaryLong030.lean ===
+'OrdinaryLong030.row_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryLong030.scan_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryLong030.project_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryLong030.ordinary_all_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== ReplayOrdinary030.lean ===
+
+全部 Lean 源文件编译通过（exit 0）。
