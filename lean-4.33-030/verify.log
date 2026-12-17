@@ -1,0 +1,279 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+IBLP030.lean: OK
+PullRaw.lean: OK
+PullWorlds.lean: OK
+PullBlock.lean: OK
+PullGate.lean: OK
+PullPlain.lean: OK
+PullBand.lean: OK
+PullWork.lean: OK
+PullStair.lean: OK
+PullSurvey.lean: OK
+PullPool.lean: OK
+PullStart.lean: OK
+PullProof.lean: OK
+PullRaw.lean: OK
+PullWorlds.lean: OK
+PullBlock.lean: OK
+PullGate.lean: OK
+PullPlain.lean: OK
+PullBand.lean: OK
+PullWork.lean: OK
+PullStair.lean: OK
+PullSurvey.lean: OK
+PullPool.lean: OK
+PullStart.lean: OK
+PullProof.lean: OK
+=== PullRaw ===
+=== PullWorlds ===
+=== PullBlock ===
+=== PullGate ===
+=== PullPlain ===
+=== PullBand ===
+=== PullWork ===
+=== PullStair ===
+=== PullSurvey ===
+=== PullPool ===
+=== PullStart ===
+'IBLP.WF030.oldEdges030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.activeCopy030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.prevAnc030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.allFills030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.fullPath030' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PullProof ===
+IBLP.WF030.iblp030 :
+  WellFounded
+    fun
+      (x y :
+        { X : IBLP.Diagram //
+          IBLP.WF030.Standard X ∧ IBLP.WF030.toShort X ≤ IBLP.WF030.toShort (IBLP.WF030.fromLimit 0 [3, 0]) }) =>
+    IBLP.WF030.toShort x.val < IBLP.WF030.toShort y.val
+IBLP.WF030.iblp030_strict :
+  WellFounded
+    fun
+      (x y :
+        { X : IBLP.Diagram //
+          IBLP.WF030.Standard X ∧ IBLP.WF030.toShort X < IBLP.WF030.toShort (IBLP.WF030.fromLimit 0 [3, 0]) }) =>
+    IBLP.WF030.toShort x.val < IBLP.WF030.toShort y.val
+IBLP.WF030.initial030 (X : IBLP.Diagram) : IBLP.WF030.Standard X ∧ IBLP.keys X ≤ IBLP.keys IBLP.D ↔ IBLP.Path IBLP.D X
+IBLP.WF030.leastStandard030 (P : IBLP.Diagram → Prop)
+  (h : ∃ X, IBLP.WF030.Standard X ∧ IBLP.WF030.toShort X ≤ IBLP.WF030.toShort IBLP.D ∧ P X) :
+  ∃ X,
+    IBLP.WF030.Standard X ∧
+      IBLP.WF030.toShort X ≤ IBLP.WF030.toShort IBLP.D ∧
+        P X ∧
+          ∀ (Y : IBLP.Diagram),
+            IBLP.WF030.Standard Y →
+              IBLP.WF030.toShort Y ≤ IBLP.WF030.toShort IBLP.D →
+                P Y → X = Y ∨ IBLP.WF030.toShort X < IBLP.WF030.toShort Y
+IBLP.WF030.noInfiniteDescending030 :
+  ¬∃ f,
+      (∀ (n : Nat), IBLP.WF030.Standard (f n)) ∧
+        IBLP.WF030.toShort (f 0) ≤ IBLP.WF030.toShort IBLP.D ∧
+          ∀ (n : Nat), IBLP.WF030.toShort (f (n + 1)) < IBLP.WF030.toShort (f n)
+IBLP.WF030.finiteTermination030 (f : Nat → Nat) :
+  ∃ n, IBLP.WF030.run IBLP.op (IBLP.WF030.fromLimit 0 [3, 0]) (List.map f (List.range n)) = []
+'IBLP.WF030.at030' depends on axioms: [propext, Quot.sound]
+'IBLP.WF030.sound030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.acc030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.wf030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.admissible030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.starTrace030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.noFallback030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.reachable030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.order030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.initial030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.initialFS030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.fallbackInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.initialWellOrder030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.strictlyBelow030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.wellOrderWords030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.fs030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.variants030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.iblp030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.iblp030_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.leastStandard030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.noInfiniteDescending030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IBLP.WF030.finiteTermination030' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RawStackBridge ===
+'RawStackBridge.ancestor_live_at' depends on axioms: [propext, Quot.sound]
+'RawStackBridge.successive_depth_formula' depends on axioms: [propext, Quot.sound]
+'RawStackBridge.consecutive_live_depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RawStackBridge.js_append_exact' depends on axioms: [propext, Quot.sound]
+'RawStackBridge.local_pointer_transport' depends on axioms: [propext, Quot.sound]
+=== PairWalk ===
+'PairWalk.source_pairs_exact' depends on axioms: [propext, Quot.sound]
+=== PullStackBridge ===
+'PullStackBridge.pull_source_len' depends on axioms: [propext, Quot.sound]
+'PullStackBridge.pull_actual_image_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PullStackBridge.pull_cap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PullStackBridge.pull_cap_exact_on_existing_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PullStackBridge.allReachable_native_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ControllerSites ===
+'ControllerSites.true_rows_legal' depends on axioms: [propext, Quot.sound]
+'ControllerSites.cur_mid_seed_reads_written' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ControllerSites.curImage_exact_written' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RawColumnBridge ===
+'RawColumnBridge.encode_then_tree' depends on axioms: [propext, Quot.sound]
+'RawColumnBridge.decoder_right_list' depends on axioms: [propext, Quot.sound]
+'RawColumnBridge.exact_family_member_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== JsOrdinary030 ===
+'JsOrdinary030.count_completed_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JsOrdinary030.right_loop_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JsOrdinary030.outgoing_loop_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JsOrdinary030.final_loop_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== IndexBridge ===
+'IndexBridge.true_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexBridge.father_zero_iff_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexBridge.projected_last_zero_iff_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== MatrixBase030 ===
+=== MatrixCodec030 ===
+'MatrixCodec030.Kp_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixCodec030.decodePair_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixCodec030.decodePair_exact_of_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== TreeCodec030 ===
+'TreeCodec030.matrix_tree_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== OrderCodec030 ===
+'OrderCodec030.matrix_lt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderCodec030.matrix_injective030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderCodec030.matrix_prefix_of_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== InverseCodec030 ===
+'InverseCodec030.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseCodec030.inverse_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseCodec030.matrix_of_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== EvalCodec030 ===
+[[0], [1, 1], [2, 1], [3, 3], [4, 3], [5, 3], [6, 6], [7, 6], [8, 6], [9, 9], [10, 9], [11, 9]]
+[{ period := 1, pts := [0, 1], marks := [] },
+ { period := 1, pts := [0, 1, 2], marks := [] },
+ { period := 2, pts := [0, 1, 2, 3], marks := [] },
+ { period := 1, pts := [2, 3, 4], marks := [] },
+ { period := 2, pts := [2, 3, 4, 5], marks := [] },
+ { period := 3, pts := [2, 3, 4, 5, 6], marks := [] },
+ { period := 1, pts := [5, 6, 7], marks := [] },
+ { period := 2, pts := [5, 6, 7, 8], marks := [] },
+ { period := 3, pts := [5, 6, 7, 8, 9], marks := [] },
+ { period := 1, pts := [8, 9, 10], marks := [] },
+ { period := 2, pts := [8, 9, 10, 11], marks := [] },
+ { period := 3, pts := [8, 9, 10, 11, 12], marks := [] }]
+true
+[{ period := 1, pts := [0, 1], marks := [] },
+ { period := 1, pts := [0, 1, 2], marks := [] },
+ { period := 2, pts := [0, 1, 2, 3], marks := [] },
+ { period := 1, pts := [2, 3, 4], marks := [] },
+ { period := 2, pts := [2, 3, 4, 5], marks := [] },
+ { period := 3, pts := [2, 3, 4, 5, 6], marks := [] },
+ { period := 3, pts := [2, 3, 4, 5, 6, 7], marks := [6] }]
+some [6]
+=== MatrixProgram030 ===
+=== MatrixStep030 ===
+=== MatrixClosed030 ===
+'MatrixClosed030.physical_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixClosed030.physical_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixClosed030.physical_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== MatrixOperation030 ===
+'MatrixOperation030.fs_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixOperation030.fs_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixOperation030.strict_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== MatrixInitial030 ===
+'MatrixInitial030.top_from_limit' depends on axioms: [propext]
+'MatrixInitial030.standard_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== JsIndexSchedule030 ===
+'JsIndexSchedule030.literal_index_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JsIndexSchedule030.literal_index_one_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Translator030 ===
+Translator030.strict_isomorphism :
+  (∀ (x : Translator030.I), Translator030.backward (Translator030.forward x) = x) ∧
+    (∀ (a : Translator030.M), Translator030.forward (Translator030.backward a) = a) ∧
+      (∀ (x y : Translator030.I),
+          (Translator030.forward x).val < (Translator030.forward y).val ↔
+            IBLP.WF030.toShort x.val < IBLP.WF030.toShort y.val) ∧
+        (∀ (x : Translator030.I) (ops : List Nat),
+            Translator030.forward (List.foldl Translator030.iChild x ops) =
+              List.foldl Translator030.mChild (Translator030.forward x) ops) ∧
+          ∀ (a : Translator030.M) (ops : List Nat),
+            Translator030.backward (List.foldl Translator030.mChild a ops) =
+              List.foldl Translator030.iChild (Translator030.backward a) ops
+Translator030.endpoint (ops : List Nat) :
+  List.foldl MatrixOperation030.fs (List.foldl MatrixOperation030.fs (MatrixInitial030.triangle 3) [2, 2, 3, 0]) ops =
+    TreeCodec030.matrix (List.foldl IBLP.op (IBLP.WF030.fromLimit 0 [3, 0]) ops)
+Translator030.closed_unique (a : TreeCodec030.MatrixColumns) :
+  MatrixInitial030.IsStandard a ∧ a ≤ MatrixInitial030.top ↔
+    ∃ X,
+      IBLP.WF030.Standard X ∧
+        IBLP.WF030.toShort X ≤ IBLP.WF030.toShort (IBLP.WF030.fromLimit 0 [3, 0]) ∧
+          TreeCodec030.matrix X = a ∧
+            ∀ (Y : IBLP.Diagram),
+              IBLP.WF030.Standard Y →
+                IBLP.WF030.toShort Y ≤ IBLP.WF030.toShort (IBLP.WF030.fromLimit 0 [3, 0]) →
+                  TreeCodec030.matrix Y = a → X = Y
+'Translator030.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Translator030.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Translator030.forward_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Translator030.backward_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Translator030.strict_isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Translator030.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Translator030.closed_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Translator030.matrix_wellFounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Productive030 ===
+'Productive030.window_full_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive030.productive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive030.window_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== UncappedFilter030 ===
+'UncappedFilter030.all_bare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UncappedFilter030.cappedTrace_iff' depends on axioms: [propext, Quot.sound]
+'UncappedFilter030.pyFilter_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UncappedFilter030.pyFilterOp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== NativePython030 ===
+'NativePython030.familyExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePython030.rowExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== StarPass030 ===
+'StarPass030.Data.markExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarPass030.realData' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PythonOne030 ===
+'PythonOne030.pyOne_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PythonOne030.py_trivial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PythonRecord030 ===
+'PythonRecord030.stable_shift' depends on axioms: [propext, Quot.sound]
+'PythonRecord030.native_record_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PythonCopyChecks030 ===
+'PythonCopyChecks030.row_py_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PythonCopyChecks030.sorted_set_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PythonCopyChecks030.copies_py_map_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PythonOp030 ===
+'PythonOp030.guardAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PythonOp030.pyOp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PythonOp030.pyEndpoint' depends on axioms: [propext, Quot.sound]
+'PythonOp030.same_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PythonOp030.strict_isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PythonSet030 ===
+'PythonSet030.allStarPrefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PythonSet030.nativeUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== CappedPython030 ===
+'CappedPython030.op_eq' depends on axioms: [propext, Quot.sound]
+'CappedPython030.paths_eq' depends on axioms: [propext, Quot.sound]
+'CappedPython030.capped_same_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== GreedyProbe030 ===
+'GreedyProbe030.threshold_keeps_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyProbe030.threshold_at_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyProbe030.least_clipped_probe_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyInverse030.fromMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyInverse030.fromMatrix_is_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== BinaryProbe030 ===
+'BinaryProbe030.fromMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryProbe030.fromMatrix_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryProbe030.least' depends on axioms: [propext, Quot.sound]
+'BinaryProbe030.binary_choice_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixProbe030.matrix_prefix_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixProbe030.trim_keeps_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FastTranslator030 ===
+'FastTranslator030.backwardFast_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FastTranslator030.backwardFast_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FastTranslator030.forward_backwardFast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FastTranslator030.backwardFast_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FastPython030 ===
+'FastPython030.fast_backward_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FastPython030.strict_isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 46 modules built from source; DEN2, uncapped Python, conditional capped Python and binary inverse axioms checked.
+PASS: 95 fixed paths: numeric Lean FS = actual BLMS v0.4 JS; full Lean rows = Python including marks; JS output = projection.
+Covers paths of length 0–3 with each index in 0–3, indices 4–9, and four small instances of the deep traceback family.
+Finite tests only: no assertion of agreement with a capped runtime beyond these calls.

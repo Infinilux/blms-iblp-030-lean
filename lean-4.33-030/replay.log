@@ -1,0 +1,3 @@
+PASS: 95 fixed paths: numeric Lean FS = actual BLMS v0.4 JS; full Lean rows = Python including marks; JS output = projection.
+Covers paths of length 0–3 with each index in 0–3, indices 4–9, and four small instances of the deep traceback family.
+Finite tests only: no assertion of agreement with a capped runtime beyond these calls.
